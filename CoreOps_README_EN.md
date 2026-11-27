@@ -16,16 +16,16 @@ The platform is currently undergoing an incremental frontend migration from a le
 
 ## Key Capabilities
 
-- **HR:** employee lifecycle, absences, time tracking, performance evaluations, skills matrix, labor-agreement categories and salary scales, and shift scheduling.
-- **Purchasing:** purchase requests with configurable multi-level approvals, supplier quotes and evaluation, budgets, and delivery tracking.
-- **Quality Management:** controlled documents, review and approval workflows, mandatory-reading tracking, audits, and risk management.
-- **Non-Conformities / CAPA:** root-cause analysis, corrective action plans, effectiveness verification, and links to quality documents and audits.
-- **IT Ticketing:** ITSM-style ticketing with SLA tracking, technician queues, satisfaction surveys, operational dashboards, and locally hosted AI-assisted triage.
-- **Infrastructure & Assets:** asset registry, QR-code tagging, physical inventory audits, and operational status tracking.
-- **Meetings:** agendas, action items, recurrence, formal meeting-minute PDF export, and calendar integration.
-- **Objectives:** OKR-style objectives, progress check-ins, and budget linkage.
-- **Training:** training records linked to employees and skills.
-- **Reusable approval engine:** a generic multi-level approval system based on roles and thresholds, shared across multiple business modules.
+- HR: employee lifecycle, absences, time tracking, performance evaluations, skills matrix, labor-agreement categories and salary scales, and shift scheduling.
+- Purchasing: purchase requests with configurable multi-level approvals, supplier quotes and evaluation, budgets, and delivery tracking.
+- Quality Management: controlled documents, review and approval workflows, mandatory-reading tracking, audits, and risk management.
+- Non-Conformities / CAPA: root-cause analysis, corrective action plans, effectiveness verification, and links to quality documents and audits.
+- IT Ticketing: ITSM-style ticketing with SLA tracking, technician queues, satisfaction surveys, operational dashboards, and locally hosted AI-assisted triage.
+- Infrastructure & Assets: asset registry, QR-code tagging, physical inventory audits, and operational status tracking.
+- Meetings: agendas, action items, recurrence, formal meeting-minute PDF export, and calendar integration.
+- Objectives: OKR-style objectives, progress check-ins, and budget linkage.
+- Training: training records linked to employees and skills.
+- Reusable approval engine: a generic multi-level approval system based on roles and thresholds, shared across multiple business modules.
 
 ---
 
@@ -194,7 +194,7 @@ Detailed implementation information that could expose internal security mechanis
 
 The current codebase includes:
 
-- **2,297 automated backend tests**, verified through test discovery.
+- \~3,100 automated backend tests, verified directly from the codebase.
 - A substantial backend unit and integration test suite.
 - Real-browser testing with Playwright for JavaScript-dependent behavior.
 - Frontend unit testing with Vitest and Testing Library.
@@ -233,7 +233,7 @@ The developer remains responsible for:
 - Deciding what is accepted into the system.
 - Operating and maintaining the resulting application.
 
-Development follows a recurring **audit → implement → harden** process rather than treating AI-generated code as automatically correct.
+Development follows a recurring audit → implement → harden process rather than treating AI-generated code as automatically correct.
 
 The goal is to use AI as a development force multiplier while maintaining human ownership of architecture, correctness, security, and system quality.
 
@@ -243,13 +243,13 @@ The goal is to use AI as a development force multiplier while maintaining human 
 
 The following metrics are measured directly from the repository:
 
-- **698 commits** across roughly three months of active development.
-- **~38,100 lines** of backend application code, excluding migrations and tests.
-- **~34,900 lines** of backend test code.
-- **~20,980 lines** of frontend TypeScript/TSX.
-- **250 database migrations.**
-- **2,297 automated backend tests.**
-- **11 Django applications**, including 9 business modules and shared core/accounts applications.
+- 857 commits across roughly five months of active development (June–November 2026).
+- \~46,600 lines of backend application code, excluding migrations and tests.
+- \~47,500 lines of backend test code.
+- \~26,900 lines of frontend TypeScript/TSX.
+- 306 database migrations.
+- \~3,100 automated backend tests.
+- 11 Django applications, including 9 business modules and shared core/accounts applications.
 
 ---
 
